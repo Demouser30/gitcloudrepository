@@ -1,0 +1,18 @@
+Version	2.0"		
+Summary	to check the functionality of Login		
+			
+Step no	Description	Inputs	Expected results
+1	Open Browser and enter the Url	https://www.amazon.in/	Home Page
+2	Click on Hello,sign in		Login page must be display
+3	enter the following values for Username and click on Continue		
+	Valid	8508434048	Accept and Navigate to password Page
+	Valid	nsasi.vmp@gmail.com	Accept and Navigate to password Page
+	Invalid	893737	"Error message be displayed as 
+""Invalid mobile number.""
+"
+	Blank		"Error message be displayed as
+""Enter your mobile number or email""
+"
+	Invalid	abc	"Error message be displayed as 
+""Invalid email address.""
+"
